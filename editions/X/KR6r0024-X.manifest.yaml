@@ -1,0 +1,778 @@
+canonical_identifier: bkk:krp/KR6r0024/X/v1
+canonical_location: https://kanripo.org/bkk/KR6r0024/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 東國僧尼錄
+  identifiers:
+    krp: KR6r0024
+    cbeta: X88n1671
+    cbeta_old_id: X88n1671
+    authorityid: CA0000781
+    json_key: X1671
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X88/X88n1671.xml
+    old_id: X88n1671
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0024_000-X.yaml, hash: 'sha256:c0fb607db7057a5c4ffad33a21e11377dbd9e338dd8e800ba79b07e8f4e12044'}
+  - {seq: 1, filename: KR6r0024_001-X.yaml, hash: 'sha256:481004f9d0c57ac4fa72f56df86e2329bf2b756de9af6ca08cd1dea205529855'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0024_000-X.markers.yaml, hash: 'sha256:7b411c89179ae01b09a4bd324b3833f92e1bdc1779435139e9b468814501d547'}
+  - {seq: 1, role: markers, filename: assets/KR6r0024_001-X.markers.yaml, hash: 'sha256:77075e3d3861fd64a115bcafc64fb1da5258c2076407aacbbee57749aa128dfa'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0024_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 東國僧尼錄目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 15606
+  label: 東國僧尼錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 名僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-2
+    span:
+    - body
+    - 2
+    - 2
+  label: 本如禪師(南嶽讓禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-3
+    span:
+    - body
+    - 13
+    - 13
+  label: 慧徹禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-4
+    span:
+    - body
+    - 17
+    - 17
+  label: 洪陟禪師(西堂藏禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-5
+    span:
+    - body
+    - 28
+    - 28
+  label: 無染禪師(麻谷徹禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-6
+    span:
+    - body
+    - 39
+    - 39
+  label: 玄昱禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-7
+    span:
+    - body
+    - 43
+    - 43
+  label: 覺體禪師(章敬惲禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-8
+    span:
+    - body
+    - 54
+    - 54
+  label: 道均禪師(南泉願禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-9
+    span:
+    - body
+    - 65
+    - 65
+  label: 品日禪師(鹽官安禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-10
+    span:
+    - body
+    - 76
+    - 76
+  label: 迦智禪師(大梅常禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-11
+    span:
+    - body
+    - 128
+    - 128
+  label: 忠彥禪師(大梅常禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-12
+    span:
+    - body
+    - 139
+    - 139
+  label: 大茅和尚(歸宗常禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-13
+    span:
+    - body
+    - 212
+    - 212
+  label: 證禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-14
+    span:
+    - body
+    - 215
+    - 215
+  label: 陟禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-15
+    span:
+    - body
+    - 218
+    - 218
+  label: 順支禪師(□山寂禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-16
+    span:
+    - body
+    - 296
+    - 296
+  label: 智異山和尚(臨濟玄禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-17
+    span:
+    - body
+    - 327
+    - 327
+  label: 欽忠禪師(石霜諸禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-18
+    span:
+    - body
+    - 338
+    - 338
+  label: 行寂禪師(石霜諸禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-19
+    span:
+    - body
+    - 349
+    - 349
+  label: 清虗禪師(石霜諸禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-20
+    span:
+    - body
+    - 360
+    - 360
+  label: 金藏和尚(洞山价禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-21
+    span:
+    - body
+    - 371
+    - 371
+  label: 清院和尚(九峯䖍禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-22
+    span:
+    - body
+    - 446
+    - 446
+  label: 臥龍和尚(雲盖元禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-23
+    span:
+    - body
+    - 507
+    - 507
+  label: 瑞岩和尚(谷山藏禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-24
+    span:
+    - body
+    - 550
+    - 550
+  label: 泊岩和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-25
+    span:
+    - body
+    - 590
+    - 590
+  label: 大嶺和尚(并谷山藏禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-26
+    span:
+    - body
+    - 673
+    - 673
+  label: 大無為禪師(雪峯存禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-27
+    span:
+    - body
+    - 685
+    - 685
+  label: 雲住和尚(雲居膺禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-28
+    span:
+    - body
+    - 753
+    - 753
+  label: 慶猷禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-29
+    span:
+    - body
+    - 757
+    - 757
+  label: 慧禪師(并雲居膺禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-30
+    span:
+    - body
+    - 768
+    - 768
+  label: 龜山和尚(長慶稜禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-31
+    span:
+    - body
+    - 843
+    - 843
+  label: 慧雲禪師(白兆圓禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-32
+    span:
+    - body
+    - 854
+    - 854
+  label: 雪嶽令光禪師(天龍機大師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-33
+    span:
+    - body
+    - 899
+    - 899
+  label: 道峯山慧炬國師(清凉益禪師法嗣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-34
+    span:
+    - body
+    - 1011
+    - 1011
+  label: 萬恒　古潭　慧鑑國師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-35
+    span:
+    - body
+    - 1511
+    - 1511
+  label: 混丘　無極老人　寶鑑國師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-36
+    span:
+    - body
+    - 2126
+    - 2126
+  label: 惠勤　懶翁　諡禪覺道號普濟尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-37
+    span:
+    - body
+    - 3559
+    - 3559
+  label: 冠宣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-38
+    span:
+    - body
+    - 3600
+    - 3600
+  label: 法言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-39
+    span:
+    - body
+    - 3649
+    - 3649
+  label: 順應　理貞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-40
+    span:
+    - body
+    - 4284
+    - 4284
+  label: 希朗　僧統
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-41
+    span:
+    - body
+    - 4401
+    - 4401
+  label: 普照大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-42
+    span:
+    - body
+    - 4481
+    - 4481
+  label: 祖師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-43
+    span:
+    - body
+    - 4543
+    - 4543
+  label: 李居仁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-44
+    span:
+    - body
+    - 5516
+    - 5516
+  label: 普德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-45
+    span:
+    - body
+    - 5598
+    - 5598
+  label: 休靜　西山大禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-46
+    span:
+    - body
+    - 6951
+    - 6951
+  label: 惟政　松雲洪濟大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-47
+    span:
+    - body
+    - 9638
+    - 9638
+  label: 華岩月首座餘事　嘿行者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-48
+    span:
+    - body
+    - 10271
+    - 10271
+  label: 尼姑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-49
+    span:
+    - body
+    - 10273
+    - 10273
+  label: 金氏(太夫角干金庾信妻)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-50
+    span:
+    - body
+    - 10347
+    - 10347
+  label: 詩僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-51
+    span:
+    - body
+    - 10349
+    - 10349
+  label: 大覺國師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-52
+    span:
+    - body
+    - 10688
+    - 10688
+  label: 無礙智國師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-53
+    span:
+    - body
+    - 10800
+    - 10800
+  label: 大鑑國師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-54
+    span:
+    - body
+    - 10949
+    - 10949
+  label: 龜山曇秀禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-55
+    span:
+    - body
+    - 11049
+    - 11049
+  label: 無己
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-56
+    span:
+    - body
+    - 11167
+    - 11167
+  label: 修禪社卓然師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-57
+    span:
+    - body
+    - 11342
+    - 11342
+  label: 雉岳老僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-58
+    span:
+    - body
+    - 11469
+    - 11469
+  label: 三重空空
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-59
+    span:
+    - body
+    - 11632
+    - 11632
+  label: 麟角禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-60
+    span:
+    - body
+    - 11699
+    - 11699
+  label: 靜明禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-61
+    span:
+    - body
+    - 11735
+    - 11735
+  label: 聖能
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-62
+    span:
+    - body
+    - 11861
+    - 11861
+  label: 無畏　招隱(山人)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-63
+    span:
+    - body
+    - 11918
+    - 11918
+  label: 坦然
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-64
+    span:
+    - body
+    - 11967
+    - 11967
+  label: 冲奯(高麗松廣社僧)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-65
+    span:
+    - body
+    - 12064
+    - 12064
+  label: 惠文(字彬然)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-66
+    span:
+    - body
+    - 12154
+    - 12154
+  label: 圓鏡(高麗玉子僧)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-67
+    span:
+    - body
+    - 12245
+    - 12245
+  label: 守真(開泰寺僧統)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-68
+    span:
+    - body
+    - 12336
+    - 12336
+  label: 義砧(國初詩僧)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-69
+    span:
+    - body
+    - 12415
+    - 12415
+  label: 正思
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-70
+    span:
+    - body
+    - 12503
+    - 12503
+  label: 逆僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-71
+    span:
+    - body
+    - 12505
+    - 12505
+  label: 辛旽(初名遍照本玉川寺婢之子以母賤不齒於其徒)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-72
+    span:
+    - body
+    - 15291
+    - 15291
+  label: 奸僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0024_X_001-mulu-73
+    span:
+    - body
+    - 15293
+    - 15293
+  label: 普雨
+  type: mulu
+  level: 1
+hash: sha256:272826bfa27773a117824f52120ce594b493aa67ef13822c9fd1a647b926d68f
