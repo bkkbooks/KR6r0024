@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0024_000.yaml, hash: 'sha256:30a80d9591c1274d880fc89f931d0c099d33e427f2e968ee28ac9b9b9562a66e'}
+  - {seq: 0, filename: KR6r0024_000.yaml, hash: 'sha256:0a6f0135cdae0209597fccd70ac42e514cd8fcd751472ebbdeefda84ab5b0f3a'}
   - {seq: 1, filename: KR6r0024_001.yaml, hash: 'sha256:b8ff6b5f3c3be9d32fbfc5edba9dab4d1db421822051f2935a54742b5ec290d5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0024_000.markers.yaml, hash: 'sha256:af135668494abf69c5abfa1cd507fa9375f5279a85b5e250edb0d373a28eb519'}
+  - {seq: 0, role: markers, filename: assets/KR6r0024_000.markers.yaml, hash: 'sha256:807497d453907a45cb7f052444b25163f74cedf6b84c0117be0c2f8c9069ae91'}
   - {seq: 1, role: markers, filename: assets/KR6r0024_001.markers.yaml, hash: 'sha256:1e0dfa41000fdcc6c39c70078767f2e944cd7a5bf5e538a38175e9b6ae616fdd'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6r0024_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 東國僧尼錄目次
@@ -777,7 +777,7 @@ table_of_contents:
   label: 普雨
   type: mulu
   level: 1
-hash: sha256:ea2a632778695a3f915fb24b3f4559fee892585334f15a832f4341a5d1962636
+hash: sha256:8f00bb1a69454d7f52f7b28c74fe18b5533c9a4bd24545c9788bb6000cfcae8f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
